@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黄靖斯 本地化作品集</title>
+  <meta name="description" content="黄靖斯 本地化作品集 — 术语命名 · 风格指南 · 源文本治理">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* ---- Page-scoped additions: guideline cards (only new component) ---- */
+    .guide {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+    .guide__card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem 1.2rem;
+    }
+    .guide__title {
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0 0 0.5rem;
+      display: flex;
+      gap: 0.5rem;
+      align-items: baseline;
+    }
+    .guide__num {
+      color: var(--accent);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      font-weight: 400;
+    }
+    .guide__rule {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.75;
+    }
+    .guide__example {
+      margin: 0.75rem 0 0;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+      line-height: 1.65;
+    }
+    .guide__tag {
+      display: inline-block;
+      margin-right: 0.4rem;
+      padding: 0.05rem 0.4rem;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.72rem;
+    }
+    .piece__note {
+      max-width: var(--measure);
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+      line-height: 1.7;
+      margin: 0 0 1.5rem;
+      padding-left: 0.75rem;
+      border-left: 2px solid var(--accent-soft);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a class="nav__brand" href="#contact">黄靖斯 · 本地化</a>
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#piece-1">命名</a>
+      <a href="#piece-2">卡牌</a>
+      <a href="#piece-3">风格指南</a>
+      <a href="#piece-4">术语表</a>
+      <a href="#piece-5">源文本治理</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <p class="hero__eyebrow">术语命名 · 风格指南 · 源文本治理</p>
+      <h1 class="hero__title">黄靖斯<br>本地化作品集</h1>
+
+      <p class="hero__tagline">名词要准，语气要对，梗要接得住。</p>
+      <p class="hero__about">
+        6 年游戏本地化与文案经验(文思海辉 本地化质量经理 → 网易《界外狂潮 FragPunk》文案/本地化)。
+        负责全游戏技能与卡牌的中英定名、风格指南与术语体系,并支撑内容在 10 个语种上线。
+        关注的不只是「翻得对不对」,而是<b>术语是否一致、语气是否统一、源文本里的不可译项有没有被提前处理</b>。
+      </p>
+
+      <p class="hero__contact" id="contact">
+        <span class="hero__contact-line"><span class="hero__contact-label">邮箱</span><a class="contact__link contact__link--email" href="mailto:jingsi_huang@163.com">jingsi_huang@163.com</a></span>
+        <span class="hero__contact-line"><span class="hero__contact-label">电话</span><a class="contact__link contact__link--phone" href="tel:15943051980">15943051980</a></span>
+      </p>
+
+      <nav class="hero__index" aria-label="跳转到作品">
+        <h2 class="hero__index-title">精选内容</h2>
+        <ol class="hero__index-list">
+          <li><a href="#piece-1">01 — 技能命名 · 全游戏中英定名</a></li>
+          <li><a href="#piece-2">02 — 卡牌包装 · 中英本地化</a></li>
+          <li><a href="#piece-3">03 — 风格指南 · 示例</a></li>
+          <li><a href="#piece-4">04 — 术语表 · 示例</a></li>
+          <li><a href="#piece-5">05 — 源文本治理 · 改写规则</a></li>
+        </ol>
+      </nav>
+
+      <a class="hero__cta" href="#works">查看内容 ↓</a>
+    </section>
+
+    <!-- ===== WORKS ===== -->
+    <section id="works" class="works">
+      <h2 class="section-title">内容</h2>
+
+      <!-- =================== PIECE 1 — 技能命名 =================== -->
+      <article id="piece-1" class="piece">
+        <header class="piece__head">
+          <h3 class="piece__title">技能命名 · 全游戏技能中英定名</h3>
+          <p class="piece__meta">网易《界外狂潮 FragPunk》 · 术语一致性 · 中英定名</p>
+        </header>
+        <p class="piece__synopsis">FragPunk 的角色技能以乐队与音乐为主题,英文原名取自经典歌曲或乐队名,尽量贴合角色设定与技能玩法。中文定名的难点在于:既要保住音乐意象与听感,又要让玩家一眼看懂「这个技能在玩法上做了什么」。为此定下一套统一规则——<b>功能优先、意象次之、长度可控、专名锁死</b>;并把英文原名与音乐出处一并留档,供社区彩蛋传播与后续语种参考。</p>
+
+        <p class="piece__gallery-label">定名示例</p>
+        <div class="skill-table-wrap">
+          <table class="skill-table">
+            <thead>
+              <tr>
+                <th scope="col">英文原名</th>
+                <th scope="col">中文定名</th>
+                <th scope="col">音乐出处</th>
+                <th scope="col">技能描述</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="skill-table__en">CHERRY BOMB</td>
+                <td class="skill-table__name">樱桃炸弹</td>
+                <td>The Runaways《Cherry Bomb》</td>
+                <td>掷出一个能量装置，装置落地后会在其附近区域生成多个能量炸弹。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">KILLER QUEEN</td>
+                <td class="skill-table__name">灭害灵</td>
+                <td>Queen《Killer Queen》</td>
+                <td>可投掷的陷阱，可主动触发或在敌人接近时触发，范围内的角色会受到持续伤害。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">THE WALL</td>
+                <td class="skill-table__name">此路不通</td>
+                <td>Pink Floyd《The Wall》</td>
+                <td>选定前方指定位置放下一个由三块防护掩体组成的盾墙。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">STICKY FINGERS</td>
+                <td class="skill-table__name">弹性黏弹</td>
+                <td>The Rolling Stones《Sticky Fingers》</td>
+                <td>立刻投掷一个弹跳粘雷，按住按键会连续投掷，粘到敌人身上或时间结束后自动引爆。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">STATION TO STATION</td>
+                <td class="skill-table__name">流沙转移</td>
+                <td>David Bowie《Station to Station》</td>
+                <td>放置可操纵信标，在限定时间内点击左键即可传送至信标处。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">MIDNIGHT RAMBLER</td>
+                <td class="skill-table__name">幽影漫步</td>
+                <td>The Rolling Stones《Midnight Rambler》</td>
+                <td>开启光学隐身状态，但只能使用近战武器，切换枪械后会自动取消隐身。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">GOLD DUST WOMAN</td>
+                <td class="skill-table__name">黄金沙暴</td>
+                <td>Fleetwood Mac《Gold Dust Woman》</td>
+                <td>在原地生成一团会向前方缓慢移动的沙尘暴，范围内的敌人会被减速。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">PAPARAZZI</td>
+                <td class="skill-table__name">附身探测仪</td>
+                <td>Lady Gaga《Paparazzi》</td>
+                <td>部署一个能够自动吸附至周遭敌人并将其暴露的陷阱，该道具能够被破坏或通过交互移除。</td>
+              </tr>
+            </tbody>
+            <tbody id="l10n-skills-more" hidden>
+              <tr>
+                <td class="skill-table__en">WALK ON THE WILD SIDE</td>
+                <td class="skill-table__name">次元行走</td>
+                <td>Lou Reed《Walk on the Wild Side》</td>
+                <td>进入断层行走，隐身且回避所有伤害，但同时也无法看到其他角色和道具。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">METERORA</td>
+                <td class="skill-table__name">流星</td>
+                <td>Linkin Park《Meteora》</td>
+                <td>使用一把可以切换倍率的单发电磁狙击步枪，在开镜状态下将对武器充能并暴露视野内的敌人。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">ELECTRIC AVENUE</td>
+                <td class="skill-table__name">电流刑场</td>
+                <td>Eddy Grant《Electric Avenue》</td>
+                <td>在前方敌人脚下召唤电流牢笼，牢笼内部的敌人会被附着上「追猎印记」。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">I CAN SEE FOR MILES</td>
+                <td class="skill-table__name">猎手感应</td>
+                <td>The Who《I Can See for Miles》</td>
+                <td>显示前方敌人的数量，增加移动速度并侦测前方低生命值状态和带有「追猎印记」的敌人。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">ASHES TO ASHES</td>
+                <td class="skill-table__name">归尘</td>
+                <td>David Bowie《Ashes to Ashes》</td>
+                <td>投掷一个落地激活的战争领域，领域内的敌人受到少量持续伤害，疾光在领域内获得伤害减免和移速增加。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">DILEMMA</td>
+                <td class="skill-table__name">流沙困境</td>
+                <td>Nelly《Dilemma》</td>
+                <td>投掷落地生效的道具，落地后将一定范围内的敌人持续吸向道具。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">EMOTIONAL RESCUE</td>
+                <td class="skill-table__name">治疗场</td>
+                <td>The Rolling Stones《Emotional Rescue》</td>
+                <td>投掷一个生物医疗装置，接触地面后自动激活并持续治疗附近的友方角色。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__en">GET BACK</td>
+                <td class="skill-table__name">利刃归鞘</td>
+                <td>The Beatles《Get Back》</td>
+                <td>使用时向脚下投掷一个标记匕首，再次使用时在短暂延迟后传送到匕首位置。匕首可以被摧毁。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <button class="piece__toggle" aria-expanded="false" aria-controls="l10n-skills-more">展开更多 ↓</button>
+      </article>
+
+      <!-- =================== PIECE 2 — 卡牌包装 =================== -->
+      <article id="piece-2" class="piece">
+        <header class="piece__head">
+          <h3 class="piece__title">卡牌包装 · 碎片卡中英本地化</h3>
+          <p class="piece__meta">网易《界外狂潮 FragPunk》 · 卡牌命名 · 英中对照</p>
+        </header>
+        <p class="piece__synopsis">碎片卡的名字是玩家最常念出口的文本,中英两侧都不是「翻译」,而是<b>各自重新起名</b>:中文侧允许网络语与四字格,英文侧要求可念、有画面、能塞进卡面。统一规则是<b>同功能、不逐字</b>——两侧都独立成梗,再靠卡牌描述锁死实际效果。</p>
+
+        <p class="piece__gallery-label">英中对照示例</p>
+        <div class="skill-table-wrap">
+          <table class="skill-table">
+            <thead>
+              <tr>
+                <th scope="col">中文卡牌名</th>
+                <th scope="col">中文描述</th>
+                <th scope="col">英文卡牌名</th>
+                <th scope="col">英文描述</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="skill-table__name">收到，收到</td>
+                <td>部署两台友方武装机器人。</td>
+                <td class="skill-table__en">Roger, Roger</td>
+                <td>Deploy 2 combat bots on your team.</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">蛋王</td>
+                <td>保持下蹲状态6秒后生成一枚蛋，食用可恢复生命值。</td>
+                <td class="skill-table__en">King of Eggs</td>
+                <td>Remain crouched for 6s to lay an egg that can be eaten to regain HP.</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">瓜皮</td>
+                <td>获得可投掷的瓜皮，敌人踩到瓜皮时会滑倒。</td>
+                <td class="skill-table__en">Melon Rinds</td>
+                <td>Get a throwable melon rind that can make enemies slip.</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">猪突猛进</td>
+                <td>玩家身边跟随一头红猪，可以撞击并缴械敌人。</td>
+                <td class="skill-table__en">Feral Hogs</td>
+                <td>A friendly red hog follows you, knocking down and disarming enemies.</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">激情开麦</td>
+                <td>音量越高，移动速度越快。</td>
+                <td class="skill-table__en">Let Them Hear You</td>
+                <td>The Louder, the Faster!</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">都别玩了</td>
+                <td>使本回合所有碎片卡失效。</td>
+                <td class="skill-table__en">Pull the Plug</td>
+                <td>Disable all Shard Cards this round.</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">除你武器</td>
+                <td>敌方持续开火一段时间后，自动丢弃主武器。</td>
+                <td class="skill-table__en">Butterfingers</td>
+                <td>After a period of continuous fire, enemies drop their primary weapon.</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">一夫当关</td>
+                <td>位于桥上时将快速恢复生命值。</td>
+                <td class="skill-table__en">Hold the Pass</td>
+                <td>Regain HP rapidly when standing on the bridge.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="piece__note">卡牌描述里的 [子弹] / [亡语] / [转化器] 等方括号为机制标签,表示该卡只对特定触发条件生效,标签名走统一术语表。</p>
+      </article>
+
+      <!-- =================== PIECE 3 — 风格指南示例 =================== -->
+      <article id="piece-3" class="piece">
+        <header class="piece__head">
+          <h3 class="piece__title">风格指南 · 示例</h3>
+          <p class="piece__meta">自撰示例 · 基于公开内容</p>
+        </header>
+        <p class="piece__note">以下为基于《界外狂潮 FragPunk》公开内容<b>自撰</b>的风格指南示例,用于展示我组织与落地风格规范的方式,<b>非项目内部文档</b>。</p>
+        <p class="piece__synopsis">风格指南不是形容词清单,而是<b>可判定的规则</b>:每一条都要能回答「这句话该不该改、改成什么」。下面按六个维度拆开,每条给出规则与来自公开内容的示例。</p>
+
+        <div class="guide">
+          <article class="guide__card">
+            <h4 class="guide__title"><span class="guide__num">01</span>叙事调性 Tone</h4>
+            <p class="guide__rule">整体偏街头亚文化与黑色幽默,允许俏皮,拒绝书面腔。避免「特此」「进行」「予以」一类公文连接词,一律口语化改写。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>「该技能可使敌人无法移动」→「让敌人原地站桩」。</p>
+          </article>
+
+          <article class="guide__card">
+            <h4 class="guide__title"><span class="guide__num">02</span>角色语气 Register</h4>
+            <p class="guide__rule">按人设建立<b>语气档位</b>(敬 / 平 / 轻 / 糙),同一角色全程不越档。中文侧用敬语与粗口的刻度区分,英文侧用缩写与俚语密度区分。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>同一句台词,「糙」档用「喂,别挡道」,「敬」档用「请您让一让,谢谢」。</p>
+          </article>
+
+          <article class="guide__card">
+            <h4 class="guide__title"><span class="guide__num">03</span>内容分级尺度</h4>
+            <p class="guide__rule">暴力与粗口以<b>目标市场的分级线</b>为准,不做逐字对应。中文的「死」「杀」在英文可降级为 knock out / take down;粗口保留类型、降低浓度。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>「干掉他」→「Take him down」而非直接对应最重的英文动词。</p>
+          </article>
+
+          <article class="guide__card">
+            <h4 class="guide__title"><span class="guide__num">04</span>幽默边界</h4>
+            <p class="guide__rule">双关、谐音、梗<b>能复刻则复刻,不能则功能优先</b>——先保证玩家看懂机制,梗作为加分项,绝不为了保梗让意思变形。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>中文「收到,收到」与英文「Roger, Roger」各自是军语/无线电梗,两侧独立成立,不硬做逐字对应。</p>
+          </article>
+
+          <article class="guide__card">
+            <h4 class="guide__title"><span class="guide__num">05</span>专名与术语</h4>
+            <p class="guide__rule">角色、技能、地图、机制标签<b>首见定名即锁死</b>,写入术语表;后续任何文本只允许引用不允许改写。音译还是意译由「玩家是否需要听懂含义」决定,一旦定下全语种沿用。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>技能名取功能意译(如 THE WALL → 此路不通),机制标签取品类既有译名(如 亡语 → Deathrattle)。</p>
+          </article>
+
+          <article class="guide__card">
+            <h4 class="guide__title"><span class="guide__num">06</span>数字 · 单位 · 格式</h4>
+            <p class="guide__rule">中英标点各遵本语言规范(中文全角、英文半角);数字与单位统一写法;按钮与卡名标注<b>字符上限</b>,译文不得超框。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>「+10%」中文写「+10%」、英文写「+10%」;卡名限定单行不换行,超长即回改源文本。</p>
+          </article>
+        </div>
+      </article>
+
+      <!-- =================== PIECE 4 — 术语表示例 =================== -->
+      <article id="piece-4" class="piece">
+        <header class="piece__head">
+          <h3 class="piece__title">术语表 · 示例</h3>
+          <p class="piece__meta">自撰示例 · 术语一致性</p>
+        </header>
+        <p class="piece__note">以下为示意用的术语表片段(部分词条取自公开内容,其余为构造示例),展示我维护术语一致性的字段与规则。</p>
+        <p class="piece__synopsis">术语表的目标是<b>消灭「同一个东西有多少种叫法」</b>。每个词条锁定四件事:唯一英文定名、所属类别、处理规则、以及为什么这么定。</p>
+
+        <div class="skill-table-wrap">
+          <table class="skill-table">
+            <thead>
+              <tr>
+                <th scope="col">中文词条</th>
+                <th scope="col">英文定名</th>
+                <th scope="col">类别</th>
+                <th scope="col">处理规则</th>
+                <th scope="col">备注</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="skill-table__name">灭害灵</td>
+                <td class="skill-table__en">KILLER QUEEN</td>
+                <td>技能名</td>
+                <td>意译 + 保功能联想</td>
+                <td>原名取 Queen 歌曲，中文取「灭杀害虫」的谐趣，兼顾陷阱吞噬敌人的功能。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">此路不通</td>
+                <td class="skill-table__en">THE WALL</td>
+                <td>技能名</td>
+                <td>功能优先，弃原意象</td>
+                <td>Pink Floyd 同名曲；中文直给「挡住去路」，可读性优于保留意象。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">收到，收到</td>
+                <td class="skill-table__en">Roger, Roger</td>
+                <td>卡牌名</td>
+                <td>双关机语，两侧各自成梗</td>
+                <td>中文军语应答 / 英文无线电代码，机制不同但都能被玩家接住。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">亡语</td>
+                <td class="skill-table__en">Deathrattle</td>
+                <td>机制标签</td>
+                <td>沿用品类既有译名，不直译</td>
+                <td>跨游戏一致性优先，玩家已有认知，不另造新词。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">部署</td>
+                <td class="skill-table__en">Deploy</td>
+                <td>机制动词</td>
+                <td>统一动词表</td>
+                <td>全项目「放出道具/机器人」一律用此动词，禁止与「放置 / 释放 / 召唤」混用。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">追猎印记</td>
+                <td class="skill-table__en">Hunt Mark</td>
+                <td>状态词</td>
+                <td>首见定名后锁死</td>
+                <td>被多个技能引用的状态，一旦定名，所有描述复用同一写法。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">瓜皮</td>
+                <td class="skill-table__en">Melon Rinds</td>
+                <td>卡牌名</td>
+                <td>归化译，保滑稽感</td>
+                <td>中文网络语 vs 英文具体物，取「踩到会滑倒」的画面而非字面。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="piece__note">字段说明:【类别】决定该词条走哪套规则(命名类 / 机制类 / 状态类);【处理规则】是给人执行的动作;【备注】记录定名理由,防止后续有人「觉得另一个更好」而随意改动。</p>
+      </article>
+
+      <!-- =================== PIECE 5 — 源文本治理 =================== -->
+      <article id="piece-5" class="piece">
+        <header class="piece__head">
+          <h3 class="piece__title">源文本治理 · 不可译项与改写规则</h3>
+          <p class="piece__meta">流程建议 · 本地化前置</p>
+        </header>
+        <p class="piece__synopsis">本地化最贵的损耗发生在<b>源文本定稿阶段</b>,而不是翻完之后。谐音、四字格、方言、敬语分层这些在中文里成立的东西,到了目标语往往无解——后端硬翻的结果就是梗丢失或者 UI 溢出。我的做法是在源文本定稿前先标出<b>不可译项</b>,并给出可执行的改写规则,把损耗压在前端,而不是等 LQA 阶段回炉。</p>
+
+        <p class="piece__gallery-label">不可译项清单与改写规则(示例)</p>
+        <div class="skill-table-wrap">
+          <table class="skill-table">
+            <thead>
+              <tr>
+                <th scope="col">源文本问题</th>
+                <th scope="col">类型</th>
+                <th scope="col">不可译原因</th>
+                <th scope="col">建议源文本改写规则</th>
+                <th scope="col">对本地化的影响</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="skill-table__name">「收到，收到」</td>
+                <td>谐音 / 双关</td>
+                <td>中文是军语应答，英文靠无线电代码成梗，两侧成立机制不同，逐字互译两边都不好笑。</td>
+                <td>允许目标语侧改写为「等值机语」，并在源文本标注「此为双关，可自由替换」。</td>
+                <td>硬译会丢梗，需在 LQA 回改；提前标注可一次到位。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">「一夫当关」</td>
+                <td>成语 / 典故</td>
+                <td>四字格直译后失去气势，且英文长度常超出 UI 框。</td>
+                <td>命名类文本允许意译；源文本附带一句「功能描述」供译者取舍。</td>
+                <td>减少长度返工，译者不必反复确认设计意图。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">你 / 您</td>
+                <td>敬语分层</td>
+                <td>英文无敬语分层，无法一一对应中文的敬 / 平 / 轻。</td>
+                <td>源文本为每句台词标注语气等级(敬 / 平 / 轻 / 糙)。</td>
+                <td>角色语气在多语种间保持一致。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">「瓜皮」</td>
+                <td>方言 / 网络梗</td>
+                <td>目标语文化中无对应物，逐字直译后玩家看不懂笑点。</td>
+                <td>标注「本地化自由项」，允许替换为等效表达，只锁死机制效果。</td>
+                <td>避免生硬直译，同时不破坏玩法表述。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">按钮 / 卡名长度</td>
+                <td>格式约束</td>
+                <td>中文短、英文长，同一文案框在英文下易溢出。</td>
+                <td>对命名与按钮类源文本标注字符上限，超限必须回改源文本。</td>
+                <td>UI 溢出返工显著减少。</td>
+              </tr>
+              <tr>
+                <td class="skill-table__name">角色 / 地图专名</td>
+                <td>专名</td>
+                <td>音译还是意译若无统一规则，会出现同一角色多种叫法。</td>
+                <td>建专名表，首见定名即锁死，全语种沿用同一策略。</td>
+                <td>全局术语一致，玩家社区不会分裂出多种译名。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="piece__note">落地方式:在文本进入翻译流程前,由文案/本地化侧过一遍 <b>不可译项清单</b>,把标注直接写进源文本的上下文说明里;这样译者拿到的是「带着意图的源文本」,而不是只能靠猜的字符串。</p>
+      </article>
+
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2026 黄靖斯。保留所有权利。</p>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+
+  <!-- ===== LIGHTBOX (required by ../js/main.js) ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="图片查看器">
+    <button class="lightbox__close" aria-label="关闭图片">×</button>
+    <button class="lightbox__prev" aria-label="上一张">‹</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__image" src="" alt="">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+    <button class="lightbox__next" aria-label="下一张">›</button>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
