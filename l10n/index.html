@@ -57,6 +57,15 @@
       color: var(--accent);
       font-size: 0.72rem;
     }
+    .guide__rule code,
+    .guide__example code {
+      font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 0.05rem 0.3rem;
+      border-radius: 3px;
+    }
     .piece__note {
       max-width: var(--measure);
       color: var(--ink-soft);
@@ -92,8 +101,9 @@
       <p class="hero__tagline">名词要准，语气要对，梗要接得住。</p>
       <p class="hero__about">
         6 年游戏本地化与文案经验(文思海辉 本地化质量经理 → 网易《界外狂潮 FragPunk》文案/本地化)。
-        负责全游戏技能与卡牌的中英定名、风格指南与术语体系,并支撑内容在 10 个语种上线。
-        关注的不只是「翻得对不对」,而是<b>术语是否一致、语气是否统一、源文本里的不可译项有没有被提前处理</b>。
+        <b>中文侧</b>:原创角色线与叙事文本。<b>英中之间</b>:全游戏技能与卡牌的中英定名,两侧互相参照、一起定。
+        <b>10 语种</b>:英文同时作为部分语种的源语言,由我牵头制定风格指南与术语表支撑落地。
+        我在意的不是「翻得对不对」,而是术语是否一致、语气是否统一、源文本里的不可译项有没有被提前处理。
       </p>
 
       <p class="hero__contact" id="contact">
@@ -317,128 +327,129 @@
         <p class="piece__note">卡牌描述里的 [子弹] / [亡语] / [转化器] 等方括号为机制标签,表示该卡只对特定触发条件生效,标签名走统一术语表。</p>
       </article>
 
-      <!-- =================== PIECE 3 — 风格指南示例 =================== -->
+      <!-- =================== PIECE 3 — 风格指南 =================== -->
       <article id="piece-3" class="piece">
         <header class="piece__head">
-          <h3 class="piece__title">风格指南 · 示例</h3>
-          <p class="piece__meta">自撰示例 · 基于公开内容</p>
+          <h3 class="piece__title">风格指南 · 节选</h3>
+          <p class="piece__meta">我牵头制定 · 与英文组共同撰写</p>
         </header>
-        <p class="piece__note">以下为基于《界外狂潮 FragPunk》公开内容<b>自撰</b>的风格指南示例,用于展示我组织与落地风格规范的方式,<b>非项目内部文档</b>。</p>
-        <p class="piece__synopsis">风格指南不是形容词清单,而是<b>可判定的规则</b>:每一条都要能回答「这句话该不该改、改成什么」。下面按六个维度拆开,每条给出规则与来自公开内容的示例。</p>
+        <p class="piece__note">以下节选自《界外狂潮 FragPunk》风格指南——由我<b>牵头、与英文组共同撰写</b>。已做脱敏与缩略,不含未公开内容。</p>
+        <p class="piece__synopsis">风格指南不是形容词清单,而是<b>可判定的规则</b>:每一条都要能回答「这句话该不该改、改成什么」。下面按六个维度节选。</p>
 
         <div class="guide">
           <article class="guide__card">
             <h4 class="guide__title"><span class="guide__num">01</span>叙事调性 Tone</h4>
-            <p class="guide__rule">整体偏街头亚文化与黑色幽默,允许俏皮,拒绝书面腔。避免「特此」「进行」「予以」一类公文连接词,一律口语化改写。</p>
-            <p class="guide__example"><span class="guide__tag">例</span>「该技能可使敌人无法移动」→「让敌人原地站桩」。</p>
+            <p class="guide__rule">快节奏、轻松愉快,<b>不做写实</b>。角色要夸张,但必须可信——是「真人的放大版」,不是卡通。允许荒诞,但荒诞不等于随机:角色始终自洽、基本不自知,<b>绝不对观众眨眼</b>。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>一个把管着一小块地盘的权限用出权力快感的同事;一个自认「怀才不遇、超前时代」的创作者——都要让玩家觉得「我认识这种人」。</p>
           </article>
 
           <article class="guide__card">
             <h4 class="guide__title"><span class="guide__num">02</span>角色语气 Register</h4>
-            <p class="guide__rule">按人设建立<b>语气档位</b>(敬 / 平 / 轻 / 糙),同一角色全程不越档。中文侧用敬语与粗口的刻度区分,英文侧用缩写与俚语密度区分。</p>
-            <p class="guide__example"><span class="guide__tag">例</span>同一句台词,「糙」档用「喂,别挡道」,「敬」档用「请您让一让,谢谢」。</p>
+            <p class="guide__rule">每个角色有自己的说话方式,但游戏整体有一个统一的「声音」:<b>新鲜、锐利、机灵</b>。台词按长度分短 / 中 / 长(约不超过 3 / 5 / 8 秒),长句可以更有个性、更难忘,但玩家听得最多的是短句。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>长句允许长,但不许读出「凑字数」的痕迹——读着不自然就砍短;能用更少的字说清,就用更少的字。</p>
           </article>
 
           <article class="guide__card">
             <h4 class="guide__title"><span class="guide__num">03</span>内容分级尺度</h4>
-            <p class="guide__rule">暴力与粗口以<b>目标市场的分级线</b>为准,不做逐字对应。中文的「死」「杀」在英文可降级为 knock out / take down;粗口保留类型、降低浓度。</p>
-            <p class="guide__example"><span class="guide__tag">例</span>「干掉他」→「Take him down」而非直接对应最重的英文动词。</p>
+            <p class="guide__rule">这是一款 T 级游戏,不是成人向。暴力不往写实做:角色被击败不会血肉横飞,而是散成方块。分级尺度<b>以目标市场的分级线为准</b>,不做逐字对应。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>「死」的呈现落在世界观上,不落在血上。</p>
           </article>
 
           <article class="guide__card">
             <h4 class="guide__title"><span class="guide__num">04</span>幽默边界</h4>
-            <p class="guide__rule">双关、谐音、梗<b>能复刻则复刻,不能则功能优先</b>——先保证玩家看懂机制,梗作为加分项,绝不为了保梗让意思变形。</p>
-            <p class="guide__example"><span class="guide__tag">例</span>中文「收到,收到」与英文「Roger, Roger」各自是军语/无线电梗,两侧独立成立,不硬做逐字对应。</p>
+            <p class="guide__rule"><b>态度和情绪 &gt; 抖机灵。</b>梗好玩,但它抓住玩家的时间远不如一个态度,也更容易过气。我们做叙事是为了让玩家在乎这个世界——宁要一个态度,不要一个梗。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>原文规则:<i>A pun can be fun, but it doesn't engage us as much as an attitude, and it wears out its welcome much faster than an attitude does.</i></p>
           </article>
 
           <article class="guide__card">
             <h4 class="guide__title"><span class="guide__num">05</span>专名与术语</h4>
-            <p class="guide__rule">角色、技能、地图、机制标签<b>首见定名即锁死</b>,写入术语表;后续任何文本只允许引用不允许改写。音译还是意译由「玩家是否需要听懂含义」决定,一旦定下全语种沿用。</p>
-            <p class="guide__example"><span class="guide__tag">例</span>技能名取功能意译(如 THE WALL → 此路不通),机制标签取品类既有译名(如 亡语 → Deathrattle)。</p>
+            <p class="guide__rule">游戏内术语统一大写并在术语表中给出定义;文案中出现时即<b>按术语表写法引用</b>,不自行改写、不另造同义词。</p>
+            <p class="guide__example"><span class="guide__tag">例</span>机制标签一旦在术语表锁定,所有界面文本只能复用同一写法。</p>
           </article>
 
           <article class="guide__card">
             <h4 class="guide__title"><span class="guide__num">06</span>数字 · 单位 · 格式</h4>
-            <p class="guide__rule">中英标点各遵本语言规范(中文全角、英文半角);数字与单位统一写法;按钮与卡名标注<b>字符上限</b>,译文不得超框。</p>
-            <p class="guide__example"><span class="guide__tag">例</span>「+10%」中文写「+10%」、英文写「+10%」;卡名限定单行不换行,超长即回改源文本。</p>
+            <p class="guide__rule">武器名 <b>≤ 15 字符(含空格)</b>;技能描述统一写成<b>主语在前、属性在后</b>——<code>Weapon damage +10%</code>,而非 <code>+10% weapon damage</code>;时间用缩写 <code>s</code> / <code>min</code>;机制标签用方括号,悬浮出解释。</p>
+            <p class="guide__example"><span class="guide__tag">例</span><code>[Kill] Weapon damage +10%</code> —— 悬浮说明「击败敌人后提升武器伤害」。</p>
           </article>
         </div>
       </article>
 
-      <!-- =================== PIECE 4 — 术语表示例 =================== -->
+      <!-- =================== PIECE 4 — 术语表 =================== -->
       <article id="piece-4" class="piece">
         <header class="piece__head">
-          <h3 class="piece__title">术语表 · 示例</h3>
-          <p class="piece__meta">自撰示例 · 术语一致性</p>
+          <h3 class="piece__title">术语表 · 节选</h3>
+          <p class="piece__meta">我维护 · 中英对照 · 字段设计</p>
         </header>
-        <p class="piece__note">以下为示意用的术语表片段(部分词条取自公开内容,其余为构造示例),展示我维护术语一致性的字段与规则。</p>
-        <p class="piece__synopsis">术语表的目标是<b>消灭「同一个东西有多少种叫法」</b>。每个词条锁定四件事:唯一英文定名、所属类别、处理规则、以及为什么这么定。</p>
+        <p class="piece__note">以下节选自《界外狂潮 FragPunk》本地化术语表(由我维护),已做脱敏与缩略,仅保留已公开词条。</p>
+        <p class="piece__synopsis">术语表的目标是<b>消灭「同一个东西有多少种叫法」</b>,同时让第一次见到这个词的人——译者、本地化、外包——都能立刻知道它指什么、用在哪。为此每个词条固定五个字段:<b>中文 | 英文 | 定义 | 适用语境 | 参考</b>。</p>
 
+        <p class="piece__gallery-label">词条示例</p>
         <div class="skill-table-wrap">
           <table class="skill-table">
             <thead>
               <tr>
-                <th scope="col">中文词条</th>
-                <th scope="col">英文定名</th>
-                <th scope="col">类别</th>
-                <th scope="col">处理规则</th>
-                <th scope="col">备注</th>
+                <th scope="col">中文</th>
+                <th scope="col">英文</th>
+                <th scope="col">定义</th>
+                <th scope="col">适用语境</th>
+                <th scope="col">参考</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td class="skill-table__name">灭害灵</td>
-                <td class="skill-table__en">KILLER QUEEN</td>
-                <td>技能名</td>
-                <td>意译 + 保功能联想</td>
-                <td>原名取 Queen 歌曲，中文取「灭杀害虫」的谐趣，兼顾陷阱吞噬敌人的功能。</td>
+                <td class="skill-table__name">胶子</td>
+                <td class="skill-table__en">Glunite</td>
+                <td>角色使用特定能力所运用的能量物质。</td>
+                <td>世界观 / 技能描述</td>
+                <td>专名,全语种统一写法</td>
               </tr>
               <tr>
-                <td class="skill-table__name">此路不通</td>
-                <td class="skill-table__en">THE WALL</td>
-                <td>技能名</td>
-                <td>功能优先，弃原意象</td>
-                <td>Pink Floyd 同名曲；中文直给「挡住去路」，可读性优于保留意象。</td>
+                <td class="skill-table__name">碎片</td>
+                <td class="skill-table__en">Shard</td>
+                <td>从平行宇宙中分裂出来的一块空间。</td>
+                <td>世界观</td>
+                <td>与「碎片卡 Shard Card」区分,不可混用</td>
               </tr>
               <tr>
-                <td class="skill-table__name">收到，收到</td>
-                <td class="skill-table__en">Roger, Roger</td>
-                <td>卡牌名</td>
-                <td>双关机语，两侧各自成梗</td>
-                <td>中文军语应答 / 英文无线电代码，机制不同但都能被玩家接住。</td>
+                <td class="skill-table__name">裂隙</td>
+                <td class="skill-table__en">Rift</td>
+                <td>通往其他碎片的传送门。</td>
+                <td>世界观</td>
+                <td>—</td>
               </tr>
               <tr>
-                <td class="skill-table__name">亡语</td>
-                <td class="skill-table__en">Deathrattle</td>
-                <td>机制标签</td>
-                <td>沿用品类既有译名，不直译</td>
-                <td>跨游戏一致性优先，玩家已有认知，不另造新词。</td>
+                <td class="skill-table__name">三杀</td>
+                <td class="skill-table__en">Triple Kill</td>
+                <td>单回合内击败三名敌人。</td>
+                <td>局内播报 / 成就</td>
+                <td>与四杀成对,写法需并列</td>
               </tr>
               <tr>
-                <td class="skill-table__name">部署</td>
-                <td class="skill-table__en">Deploy</td>
-                <td>机制动词</td>
-                <td>统一动词表</td>
-                <td>全项目「放出道具/机器人」一律用此动词，禁止与「放置 / 释放 / 召唤」混用。</td>
+                <td class="skill-table__name">四杀</td>
+                <td class="skill-table__en">Quadra Kill</td>
+                <td>单回合内击败四名敌人。</td>
+                <td>局内播报 / 成就</td>
+                <td>英文是 Quadra,不是 Quadruple</td>
               </tr>
               <tr>
-                <td class="skill-table__name">追猎印记</td>
-                <td class="skill-table__en">Hunt Mark</td>
-                <td>状态词</td>
-                <td>首见定名后锁死</td>
-                <td>被多个技能引用的状态，一旦定名，所有描述复用同一写法。</td>
+                <td class="skill-table__name">连胜奖励</td>
+                <td class="skill-table__en">Win Streak Bonus</td>
+                <td>连续获胜时给予的额外奖励。</td>
+                <td>局内经济系统</td>
+                <td>与「连败补偿」成对</td>
               </tr>
               <tr>
-                <td class="skill-table__name">瓜皮</td>
-                <td class="skill-table__en">Melon Rinds</td>
-                <td>卡牌名</td>
-                <td>归化译，保滑稽感</td>
-                <td>中文网络语 vs 英文具体物，取「踩到会滑倒」的画面而非字面。</td>
+                <td class="skill-table__name">连败补偿</td>
+                <td class="skill-table__en">Loss Bonus</td>
+                <td>连续失败时给予的经济补偿。</td>
+                <td>局内经济系统</td>
+                <td>与「连胜奖励」成对</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="piece__note">字段说明:【类别】决定该词条走哪套规则(命名类 / 机制类 / 状态类);【处理规则】是给人执行的动作;【备注】记录定名理由,防止后续有人「觉得另一个更好」而随意改动。</p>
+        <p class="piece__note">字段作用:【定义】给译者判断上下文,不进入游戏文本;【适用语境】标明该词出现在哪(世界观 / 界面 / 播报),避免译者按错误语境措辞;【参考】记录定名理由与易错点,防止后续有人「觉得另一个更好」而随意改动。</p>
       </article>
 
       <!-- =================== PIECE 5 — 源文本治理 =================== -->
